@@ -1,5 +1,5 @@
 """Print the newest headlines from every source.   python3 feeds.py"""
-import urllib.request,re,html,sys
+import urllib.request,gzip,re,html,sys
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from email.utils import parsedate_to_datetime
@@ -14,6 +14,7 @@ def get(kv):
     k,u=kv
     try:
         d=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 (Macintosh) newsreader"}),timeout=15).read()
+        if d[:2]==b'\x1f\x8b': d=gzip.decompress(d)  # some sites always send compressed data
         r=ET.fromstring(d); out=[]
         for e in r.iter():
             if e.tag.split('}')[-1] not in('item','entry'):continue
