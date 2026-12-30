@@ -1,0 +1,154 @@
+<issue date="2026-12-30" shown="Wednesday, 30 December 2026" number="Sample issue">
+
+<section id="front" title="Front page">
+<p class="kicker">Three stories that matter today</p>
+
+<h2>Hackers copied the code of Google’s newest AI</h2>
+<p class="lead">Google says someone broke into a testing system over Christmas and took copies of two AI models, Gemini 4 Hydrogen and the more advanced Gemini 4 Carbon.</p>
+<p>The break-in happened on 24 and 25 December. The attacker got in through a weakness involving one employee’s login details. Google says it has closed the access, is working with the FBI, and has found no sign that customer data was opened or that any model was changed.</p>
+<p>One security specialist told the BBC that this is thought to be the first publicly known theft of code from a major AI company.</p>
+<p class="why"><b>Why it matters.</b> The value of an AI company sits largely in files that can be copied. And the way in was not exotic: it was one person’s login.</p>
+<p class="do"><b>For you.</b> Google reports no effect on customers. It is still a good day to turn on two-step sign-in wherever you have put it off.</p>
+<p class="src">Source: BBC News, 30 December</p>
+
+<h2>Claude’s desktop app was quietly inspecting some computers</h2>
+<p class="lead">Anthropic has removed a hidden part of the Claude Desktop app that collected details about users’ machines without clearly telling them.</p>
+<p>A developer who goes by WildVariable found it. On their PC it ran 153 checks and produced a report with 136 fields, covering hardware, security software and some user activity.</p>
+<p>Anthropic calls it a fraud-prevention test. It says the test ran from 15 to 27 December on fewer than 10 percent of Free, Pro, Max and Ultra accounts, and did not read chats, documents or typing. The company also admits that the code was broader than the test needed. It says it is deleting the data.</p>
+<p class="do"><b>For you.</b> If you use Claude Desktop, update it to the latest version. That removes what is left of the code.</p>
+<p class="note"><b>Please note:</b> this paper is written by Claude, which is made by Anthropic. On stories like this one, read the original too.</p>
+<p class="src">Source: The Verge, 29 December</p>
+
+<h2>Using AI should get cheaper in 2027</h2>
+<p class="lead">People are using far more AI than in the summer, but they are not paying more for it.</p>
+<p>TechCrunch reports that the amount of text processed by AI models has grown 89 percent since the summer, while total spending on it stayed flat. Free-to-download models are improving, and many businesses find them good enough.</p>
+<p>Building AI is moving the other way. Chips, power and loans are all getting more expensive, and several investors expect weaker data-centre companies to be sold or to close.</p>
+<p class="why"><b>Keep in mind.</b> The part about 2027 is a set of predictions, mostly from investors with money in the outcome. They also disagree with each other about chip prices.</p>
+<p class="do"><b>For you.</b> Small personal projects, like a newspaper written overnight, are the kind of thing that benefits when prices fall.</p>
+<p class="src">Source: TechCrunch, 29 December</p>
+</section>
+
+<section id="ai" title="AI, explained">
+<p class="kicker">One idea a day</p>
+<h2>Perplexity: how surprised is the machine?</h2>
+<p class="lead">Finish this sentence: “In the morning I drink a cup of …”</p>
+<p>You probably thought of coffee or tea. “Gravel” would surprise you. A language model does the same thing: for every next word, it gives each option a probability.</p>
+<p><b>Perplexity</b> measures how surprised the model is, on average, by the words that really come next. Less surprise gives a lower score, and a lower score usually means a more capable model. (It has nothing to do with the search app of the same name.)</p>
+<p>It is in the news because OpenAI’s chief scientist has suggested that AI companies could use this score to agree on a speed limit for development.</p>
+<h3>The catch</h3>
+<p>An early analysis found that two OpenAI models, GPT-4o and o1, had the same score at the end of their first training stage. Yet o1 was clearly better at hard maths and coding. The difference came later, from extra training and from giving the model more time to work through a problem.</p>
+<p class="why"><b>The lesson.</b> A single number can miss what you care about. If you want to know whether an AI is good at <i>your</i> task, test it on your task.</p>
+<p class="src">Source: TechCrunch, 28 December</p>
+
+<h2>Try this today</h2>
+<p class="kicker">About 10 minutes</p>
+<p>Wharton professor Ethan Mollick suggests giving AI a whole, ambitious job in a field you know well enough to judge. Then spend your time correcting it. Here is a small version:</p>
+<ol>
+<li>Ask an AI for a 45-second reel script on a training topic you know well.</li>
+<li>Mark every claim: <b>right</b>, <b>wrong</b> or <b>no proof</b>.</li>
+<li>Send your marks back and ask for a new version.</li>
+<li>Write down what it got wrong. That list is your first AI test, and you can reuse it with any model.</li>
+</ol>
+<p>Mollick’s own large experiment shows why step 2 matters. On ordinary computer tasks, 52 percent of the AI’s work was judged ready to use. On the hardest versions it was 11 percent. The judges were AIs too, and judges from other companies were stricter: 42 and 8 percent.</p>
+<p class="src">Source: One Useful Thing, 21 December. The exercise is ours.</p>
+</section>
+
+<section id="training" title="Training">
+<p class="kicker">Evidence in plain language</p>
+<h2>Do you need to bulk to build muscle?</h2>
+<p class="lead">Most lifters don’t, argues Jordan Feigenbaum, MD, of Barbell Medicine. Unless you are already very lean, extra food mostly adds fat.</p>
+<p>Three studies from his article:</p>
+<ul>
+<li><b>Deficit against maintenance.</b> In 30 trained people, both diet groups gained about 1 kg of fat-free mass. The deficit group lost 2.9 kg of fat, the maintenance group 1.4 kg.</li>
+<li><b>Small against larger surplus.</b> In 21 trained lifters over eight weeks, eating 5 or 15 percent extra gave no clear advantage in muscle thickness over maintenance. Faster weight gain mainly meant more fat.</li>
+<li><b>Elite athletes.</b> One group ate about 620 Calories a day more than the other. Its fat mass rose 15 percent, against 3 percent. Lean mass and strength did not differ.</li>
+</ul>
+<h3>What he recommends</h3>
+<table>
+<tr><th>If you are</th><th>Eat</th></tr>
+<tr><td>Lean: under about 12% body fat (men) or 20% (women)</td><td>150 to 300 Calories above maintenance</td></tr>
+<tr><td>Above that</td><td>Maintenance is enough</td></tr>
+<tr><td>Losing fat and building muscle</td><td>A deficit under about 400 Calories</td></tr>
+</table>
+<p>Protein: about 1.6 g per kg of body weight a day, and closer to 2.5 g if you are lean and dieting.</p>
+<p class="why"><b>How sure is this?</b> Fairly, not fully. The studies are small and short, and nearly all the people in them were men. The body-fat limits are rough guides, and home scales measure body fat poorly.</p>
+<p class="src">Source: Barbell Medicine, 13 December. They also sell training programmes.</p>
+
+<h2>In brief: crash diets cost more protein</h2>
+<p>Eighteen men with obesity lived at a research unit in Scotland while they lost weight. Early on, protein made up 8.5 percent of the weight lost on a very-low-calorie diet, but 4.2 percent on a moderate one. The loss slowed as the diet went on. It was a small study in men only, so treat it as a hint in favour of slower dieting, not as proof.</p>
+<p class="src">Source: Curtin University, via ScienceDaily, December</p>
+</section>
+
+<section id="f1" title="Formula 1">
+<p class="kicker">Spoiler-free: no 2026 results or standings</p>
+<h2>Ferrari wants Horner, but not all of Ferrari</h2>
+<p class="lead">Ferrari has approached former Red Bull boss Christian Horner about running its team, the BBC reports from unnamed sources.</p>
+<p>The job is open because Frédéric Vasseur resigned on 14 December. Chairman John Elkann is seriously considering Horner. Chief executive Benedetto Vigna is said to be against it.</p>
+<p>The sticking point is control. Horner reportedly wants to answer directly to Elkann and bypass Vigna. Nothing is agreed, and Ferrari says it is looking at several candidates.</p>
+<p><b>Next date:</b> Ferrari shows its 2027 car on 17 February.</p>
+<p class="src">Source: BBC Sport, 28 December</p>
+
+<h2>The V8 is coming back in 2030</h2>
+<p>The FIA has approved the outline for Formula 1’s next engine: a 2.1-litre turbocharged V8 on sustainable fuel. It keeps about 100 kW of electric power, plus another 100 kW in overtake mode. The aim is lighter, more agile cars and lower engine costs. Detailed engine rules are due in June 2027.</p>
+<p class="src">Source: Formula1.com, December</p>
+
+<h2>Three years later, Las Vegas pays up</h2>
+<p>Remember the loose manhole cover that ended first practice after eight minutes in 2023? Fans who were sent home before the delayed second session received their settlement money on 28 December: about $68 for a Thursday ticket and $121 for a three-day ticket.</p>
+<p class="src">Source: The Race, 29 December</p>
+</section>
+
+<section id="reel" title="Reel idea">
+<p class="kicker">One idea for your channel</p>
+<h2>“Cortisol belly” is almost true</h2>
+<p class="lead">It is a popular claim with a real fact hidden inside, which makes it a good reel.</p>
+<h3>Three openings</h3>
+<ol>
+<li>“Stress isn’t storing fat on your belly. This is what it’s really doing.”</li>
+<li>“Cortisol belly is real. You almost certainly don’t have it.”</li>
+<li>“Don’t buy the cortisol supplement. Do this tonight.”</li>
+</ol>
+<h3>The story in 45 seconds</h3>
+<ol>
+<li><b>The true part.</b> Very high cortisol for months can move fat to the belly. That happens in Cushing’s syndrome, which is rare, or with long-term steroid medicine.</li>
+<li><b>The twist.</b> The rise from a stressful week, a diet or hard training is small and short.</li>
+<li><b>The real problem.</b> Stress makes many people eat more, sleep less and move less.</li>
+<li><b>The proof.</b> In one study, people dieted on 5.5 or 8.5 hours of sleep. They lost the same weight, but with short sleep only 0.6 kg of it was fat, against 1.4 kg.</li>
+<li><b>The ending.</b> Skip the supplement. Protect your sleep, train, and keep any deficit modest.</li>
+</ol>
+<p class="why"><b>Before you film.</b> Open the original and check the sleep study yourself. Tell viewers with signs of a real hormone problem to see a doctor.</p>
+<p class="src">Source: Barbell Medicine, 26 December. The openings are ours.</p>
+</section>
+
+<section id="home" title="Slovenia in one minute">
+<h2>Inflation ends the year at 2.6 percent</h2>
+<p>Prices in December were 2.6 percent higher than a year earlier. The biggest push came from housing, water, electricity, gas and other fuels, which went up 9.4 percent as a group.</p>
+<p>Compared with November, prices fell by 0.8 percent on average, mostly because fuel got cheaper. Diesel dropped 10.9 percent in a month and petrol 8.3 percent.</p>
+<p class="src">Source: RTV Slovenija, 30 December</p>
+</section>
+
+<section id="made" title="How this issue was made">
+<p>Claude checked 18 news feeds, two of which did not answer. It picked the stories, read the parts it used and wrote every summary in its own words. No person has edited it, so mistakes are possible.</p>
+<h2>Three questions for you</h2>
+<ol>
+<li>Which story would you have skipped?</li>
+<li>What was missing?</li>
+<li>Was it too long, too short or about right?</li>
+</ol>
+<p>Your answers are how the next issue learns your taste.</p>
+<h2>Read the originals</h2>
+<ul class="links">
+<li><a href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo">Google AI code stolen (BBC)</a></li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Claude device scanner (The Verge)</a></li>
+<li><a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">AI prices in 2027 (TechCrunch)</a></li>
+<li><a href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/">Perplexity as a speed limit (TechCrunch)</a></li>
+<li><a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">Machines I Built in My Sleep (Ethan Mollick)</a></li>
+<li><a href="https://www.barbellmedicine.com/blog/calorie-surplus-to-build-muscle/">Calorie surplus (Barbell Medicine)</a></li>
+<li><a href="https://www.sciencedaily.com/releases/2026/12/261216074037.htm">Fast weight loss (ScienceDaily)</a></li>
+<li><a href="https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo">Horner and Ferrari (BBC Sport)</a></li>
+<li><a href="https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo">V8 engines (Formula1.com)</a></li>
+<li><a href="https://www.the-race.com/business/fans-finally-repaid-from-3million-pool-over-f1s-2023-las-vegas-practice-debacle/">Las Vegas refunds (The Race)</a></li>
+<li><a href="https://www.barbellmedicine.com/blog/is-cortisol-belly-real/">Cortisol belly (Barbell Medicine)</a></li>
+<li><a href="https://www.rtvslo.si/slovenija/medletna-inflacija-decembra-padla-na-2-6-odstotka/804710">Inflacija (RTV Slovenija)</a></li>
+</ul>
+</section>
+</issue>

@@ -1,0 +1,114 @@
+<issue date="2026-12-30" shown="Wednesday, 30 December 2026" number="Issue 2">
+
+<section id="front" title="Front page">
+<p class="kicker">Three stories that matter today</p>
+
+<h2>AI handles longer coding jobs, but the chart needs care</h2>
+<p class="lead">The research group METR measures how long a programming task can be before AI fails it. In November the answer was about 40 hours of human work.</p>
+<p>In early 2025 it was about one hour. METR says the figure now doubles every 3.6 months. To build the newest test, it paid seven programmers 90,000 dollars to do some of the long tasks by hand.</p>
+<p class="why"><b>What we know.</b> The progress on these tasks is measured. But a pass means the AI succeeds half of the time, only programming is tested, and there were too few people to time every long task, so some times are estimates. The writer’s main point: the tasks that are easy to test are also the ones AI is best at.</p>
+<p class="do"><b>For you.</b> Expect strong help with work that has a clear goal and a clear check. Expect less where success is hard to define. Forecasts that extend the line into 2028 are guesses.</p>
+<p class="src">Source: Understanding AI, 18 December (the free part of the article)</p>
+
+<h2>Robots now help to build solar farms</h2>
+<p class="lead">A robot from Maximo Robotics lifts heavy solar panels into place, and a person fastens them.</p>
+<p>On its best days, the company says, one robot and one worker install more than 600 panels. It reports over 300,000 finished tasks by October, and plans 3 million more in 2027. The robot moves slowly, stops when something is in the way, and cannot drive backwards.</p>
+<p class="why"><b>What we know.</b> The robots are in use on real sites. The speed figures come from the company, which sells the service. The article quotes no workers and no independent test.</p>
+<p>The company’s head expects purpose-built machines to do this job, not human-shaped robots, which he says are not strong enough yet. He sells the first kind.</p>
+<p class="do"><b>For you.</b> A useful pattern to notice: the machine takes the heavy, repeated step, and the person keeps the careful one.</p>
+<p class="src">Source: Ars Technica, 21 December</p>
+
+<h2>Driverless taxis: freedom for some, not yet for others</h2>
+<p class="lead">Many blind people welcome robotaxis. Many wheelchair users are worried about them. Both have good reasons.</p>
+<p>In an American survey from June, 47 percent of blind and low-vision people called self-driving cars extremely important, against 12 percent of sighted people. One reason is guide dogs: in another survey, 73 percent of ride-hailing users with a guide dog said that a trip had been dropped.</p>
+<p>Wheelchair users face a different problem. No self-driving car on the market is built for wheelchairs, and designing one would take years. In Washington, some asked the city to wait until such cars exist.</p>
+<p class="why"><b>What is open.</b> Nobody disputes the benefit or the gap. The argument is about order: who goes first, and who has to wait.</p>
+<p class="src">Source: Understanding AI, 8 December</p>
+</section>
+
+<section id="ai" title="AI you can use">
+<p class="kicker">About 10 minutes</p>
+<h2>Let AI argue against your plan</h2>
+<p class="lead">Useful before any decision you already half like: a purchase, a new habit, a project.</p>
+<p>AI chats tend to agree with you. If you ask “Is this a good idea?”, you often hear yes. So give it the opposite job.</p>
+<h3>Try it</h3>
+<ol>
+<li>Pick a small real plan. Leave out names and money.</li>
+<li>Write it in three sentences: what, why and by when.</li>
+<li>Paste it under this text:</li>
+</ol>
+<p class="prompt">Here is my plan. Do not tell me if it is good. Give me the three strongest reasons it could fail, the most likely one first. For each, tell me what I would notice early, and the smallest change that would help. Then ask me the one question I am avoiding.</p>
+<h3>Check the answer</h3>
+<p>Cross out every reason that would fit any plan, such as “you may lose motivation”. Keep the ones that mention something only true of yours. If it states a fact or a number, look it up, because it can invent them.</p>
+<p class="why"><b>Why it works.</b> It is easier to improve a plan once you imagine that it has already gone wrong. The early signs matter most: they turn a worry into something you can check.</p>
+</section>
+
+<section id="puzzle" title="Puzzle">
+<p class="kicker">Number 1. Pencil or Python. Level: easy</p>
+<h2>The free coffee</h2>
+<p class="lead">A gym rewards its regular visitors.</p>
+<p>On every 3rd visit you get a free coffee. On every 5th visit you get a free shake. On some visits you get both.</p>
+<p>In your first 100 visits, <b>on how many visits do you get something for free?</b></p>
+<p>A visit with both a coffee and a shake counts once.</p>
+<p class="note"><b>Before you turn the page:</b> guess first. Is it more or less than half of your visits?</p>
+<h2>Hint</h2>
+<p>Try only the first 15 visits and write them down. Mark the coffees, then the shakes.</p>
+<p>One of those visits gets two marks. How often does that happen in 100 visits?</p>
+<p>The solution is near the end of this issue.</p>
+</section>
+
+<section id="economics" title="Economics">
+<p class="kicker">A model from microeconomics</p>
+<h2>Where should your next hour go?</h2>
+<p class="lead">Most of us ask which activity is the most valuable. The better question is which one is the most valuable <i>next</i>.</p>
+<p>Imagine three free hours and two things to do: a paid job and a course. The first hour of each helps the most. After that, each extra hour adds a little less.</p>
+<table>
+<tr><th>Hour</th><th>Job adds</th><th>Course adds</th></tr>
+<tr><td>1st</td><td>30</td><td>25</td></tr>
+<tr><td>2nd</td><td>20</td><td>15</td></tr>
+<tr><td>3rd</td><td>10</td><td>5</td></tr>
+</table>
+<p>The job wins in every row, so should it get all three hours? That gives 30 + 20 + 10 = 60. Now choose hour by hour, always taking the largest number left: 30, then 25, then 20. That is 75, from two hours of work and one of study.</p>
+<p>Economists call this <b>thinking at the margin</b>. Time is well divided when the last hour in each activity adds about the same. If one adds more, move an hour there.</p>
+<h3>Where the model fails</h3>
+<ul>
+<li><b>Switching is not free.</b> If changing tasks costs you 20 minutes, small slices lose their value.</li>
+<li><b>Some work pays late.</b> The first hours of writing or learning can feel useless, and the gain comes near the end.</li>
+<li><b>We rarely know the numbers.</b> We guess them, and we tend to overrate what is urgent.</li>
+</ul>
+<p class="do"><b>Try it today.</b> Before you start the third hour of anything, ask what this hour adds, and what else it could do.</p>
+<p class="src">A standard textbook idea. The numbers are ours.</p>
+</section>
+
+<section id="solution" title="Solution">
+<p class="kicker">Puzzle number 1</p>
+<h2>The free coffee, solved</h2>
+<p class="lead">You get something for free on 47 visits.</p>
+<p><b>Count each reward.</b> 100 divided by 3 gives 33 coffees. 100 divided by 5 gives 20 shakes. Together that is 53.</p>
+<p><b>Remove what you counted twice.</b> Both rewards fall on every 15th visit: 15, 30, 45, 60, 75 and 90. That is 6 visits, and 53 − 6 = 47.</p>
+<p>So it is a little less than half.</p>
+<h3>The same in Python</h3>
+<pre>count = 0
+for visit in range(1, 101):
+    coffee = visit % 3 == 0
+    shake = visit % 5 == 0
+    if coffee or shake:
+        count = count + 1
+print(count)</pre>
+<p>The sign <b>%</b> gives the remainder of a division. If nothing is left over, the visit is a multiple of 3 or 5.</p>
+<p class="why"><b>The idea.</b> Add the groups, then subtract the overlap. It is called inclusion and exclusion, and it helps whenever two lists share members.</p>
+<p class="do"><b>One step further.</b> The gym adds a free towel on every 7th visit. What changes? The answer is in the next issue.</p>
+</section>
+
+<section id="made" title="How this issue was made">
+<p>This is a second issue for the same day, to try the new format. The stories come from 28 news sources. Claude chose them, read them and wrote every summary in its own words. The article on coding tasks continues behind a paywall, and only its free part was read. No person has edited this issue, so mistakes are possible.</p>
+<h2>Two questions for you</h2>
+<ol><li>Was the puzzle too easy, too hard or about right?</li><li>Did the news feel fair and calm?</li></ol>
+<h2>Read the originals</h2>
+<ul class="links">
+<li><a href="https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is">AI and longer coding tasks (Understanding AI)</a></li>
+<li><a href="https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/">Robots and solar farms (Ars Technica)</a></li>
+<li><a href="https://www.understandingai.org/p/robotaxis-could-be-revolutionary">Robotaxis and disabled riders (Understanding AI)</a></li>
+</ul>
+</section>
+</issue>
