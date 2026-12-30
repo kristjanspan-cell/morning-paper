@@ -1,0 +1,8 @@
+# private: never upload
+kindle-address.txt
+sent.log
+reader.md
+# built files
+*.epub
+__pycache__/
+.DS_Store

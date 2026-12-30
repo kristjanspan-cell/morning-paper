@@ -1,0 +1,103 @@
+<!-- The model for an issue. Copy the structure, not the date. The puzzle and the economics piece below were printed on
+     30 December 2026 in issues/2026-12-30-new.xml: they are examples of length and tone, do not print them again.
+     The towel question is still open: the answer is 55 visits. Print it in the next issue, with the new line
+     `towel = visit % 7 == 0` and `if coffee or shake or towel:`. That issue also explains the first program line by line in
+     short, because the printed solution of 30 December had no "Line by line" part.
+     Notes like this one never reach the Kindle. -->
+<issue date="2026-12-31" shown="Thursday, 31 December 2026" number="Issue 2">
+
+<section id="front" title="Front page">
+<p class="kicker">Three stories that matter today</p>
+<h2>A calm headline that says what happened</h2>
+<p class="lead">One or two sentences: the news itself.</p>
+<p>What it can do or what changed, with the numbers that matter.</p>
+<p class="why"><b>What we know.</b> What is shown, what is only claimed and by whom, and what is still open.</p>
+<p class="do"><b>For you.</b> What it changes in daily life. Leave this out if the honest answer is nothing.</p>
+<p class="src">Source: Name, date</p>
+</section>
+
+<section id="ai" title="AI you can use">
+<p class="kicker">About 10 minutes</p>
+<h2>The everyday job it helps with</h2>
+<p class="lead">When this is useful, in one sentence.</p>
+<h3>Try it</h3>
+<ol><li>One small step at a time.</li></ol>
+<p class="prompt">The text to give the AI, ready to copy.</p>
+<h3>Check the answer</h3>
+<p>What it tends to get wrong here, and how to notice.</p>
+<p class="why"><b>Why it works.</b> The idea behind it, so the reader can use it for other things.</p>
+</section>
+
+<section id="puzzle" title="Puzzle">
+<p class="kicker">Number 1. Pencil or Python. Level: easy</p>
+<h2>The free coffee</h2>
+<p class="lead">A gym rewards its regular visitors.</p>
+<p>On every 3rd visit you get a free coffee. On every 5th visit you get a free shake. On some visits you get both.</p>
+<p>In your first 100 visits, <b>on how many visits do you get something for free?</b></p>
+<p>A visit with both a coffee and a shake counts once.</p>
+<p class="note"><b>Before you turn the page:</b> guess first. Is it more or less than half of your visits?</p>
+<h2>Hint</h2>
+<p>Try only the first 15 visits and write them down. Mark the coffees, then the shakes.</p>
+<p>One of those visits gets two marks. How often does that happen in 100 visits?</p>
+<p>The solution is near the end of this issue.</p>
+</section>
+
+<section id="economics" title="Economics">
+<p class="kicker">A model from microeconomics</p>
+<h2>Where should your next hour go?</h2>
+<p class="lead">Most of us ask which activity is the most valuable. The better question is which one is the most valuable <i>next</i>.</p>
+<p>Imagine three free hours and two things to do: a paid job and a course. The first hour of each helps the most. After that, each extra hour adds a little less.</p>
+<table>
+<tr><th>Hour</th><th>Job adds</th><th>Course adds</th></tr>
+<tr><td>1st</td><td>30</td><td>25</td></tr>
+<tr><td>2nd</td><td>20</td><td>15</td></tr>
+<tr><td>3rd</td><td>10</td><td>5</td></tr>
+</table>
+<p>The job wins in every row, so should it get all three hours? That gives 30 + 20 + 10 = 60. Now choose hour by hour, always taking the largest number left: 30, then 25, then 20. That is 75, from two hours of work and one of study.</p>
+<p>Economists call this <b>thinking at the margin</b>. Time is well divided when the last hour in each activity adds about the same. If one adds more, move an hour there.</p>
+<h3>Where the model fails</h3>
+<ul>
+<li><b>Switching is not free.</b> If changing tasks costs you 20 minutes, small slices lose their value.</li>
+<li><b>Some work pays late.</b> The first hours of writing or learning can feel useless, and the gain comes near the end.</li>
+<li><b>We rarely know the numbers.</b> We guess them, and we tend to overrate what is urgent.</li>
+</ul>
+<p class="do"><b>Try it today.</b> Before you start the third hour of anything, ask what this hour adds, and what else it could do.</p>
+<p class="src">A standard textbook idea. The numbers are ours.</p>
+</section>
+
+<section id="solution" title="Solution">
+<p class="kicker">Puzzle number 1</p>
+<h2>The free coffee, solved</h2>
+<p class="lead">You get something for free on 47 visits.</p>
+<p><b>Count each reward.</b> 100 divided by 3 gives 33 coffees. 100 divided by 5 gives 20 shakes. Together that is 53.</p>
+<p><b>Remove what you counted twice.</b> Both rewards fall on every 15th visit. That is 6 visits, and 53 − 6 = 47.</p>
+<h3>In Python</h3>
+<pre>count = 0
+for visit in range(1, 101):
+    coffee = visit % 3 == 0
+    shake = visit % 5 == 0
+    if coffee or shake:
+        count = count + 1
+print(count)</pre>
+<h3>Line by line</h3>
+<ul>
+<li><b>count = 0</b> makes a counter called <i>count</i> and starts it at zero.</li>
+<li><b>for visit in range(1, 101):</b> repeats the lines below it, with <i>visit</i> going from 1 to 100. The last number, 101, is not included.</li>
+<li><b>visit % 3 == 0</b> asks a question: is the remainder zero? The answer is True or False.</li>
+<li><b>if coffee or shake:</b> goes on only when at least one of them is True.</li>
+<li><b>count = count + 1</b> takes the old value, adds one and keeps the result.</li>
+<li><b>print(count)</b> shows the answer. It is not indented, so it runs once, after the loop.</li>
+</ul>
+<h3>New today</h3>
+<p><b>%</b> gives the remainder of a division: 7 % 3 is 1, and 9 % 3 is 0. <b>=</b> stores a value, while <b>==</b> compares two values. Spaces at the start of a line matter: they show what belongs inside the loop.</p>
+<p class="do"><b>Change it yourself.</b> The gym adds a free towel on every 7th visit. You need one new line and one small change. The answer is in the next issue.</p>
+</section>
+
+<section id="made" title="How this issue was made">
+<p>How many sources were checked, which ones failed, and that Claude wrote it and no person edited it.</p>
+<h2>One question for you</h2>
+<p>Was the puzzle too easy, too hard or about right?</p>
+<h2>Read the originals</h2>
+<ul class="links"><li><a href="https://example.com">Title (Source)</a></li></ul>
+</section>
+</issue>
