@@ -23,6 +23,11 @@ A scheduled task in the Claude app runs all four steps each morning.
 | `puzzles/` | The Python solutions, ready to run |
 | `practice.py`, `practice/` | Two-minute Python lessons: type the one missing piece. On a Mac, double-click `Practice.command` |
 
+## Sharing it
+`web/` is a small sign-up page for people you invite. They enter a personal code, connect their Kindle, pick the parts they
+like and the mornings they want. `send_to_readers.py` then sends them the same issue, without the parts they skipped.
+`invite.py` makes a code for one person.
+
 ## Make your own
 You need a Mac with Python 3 and the Mail app. There is nothing else to install.
 

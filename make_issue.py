@@ -1,4 +1,7 @@
-"""Turn issues/<date>.xml into a Kindle-friendly e-book.   python3 make_issue.py 2026-12-30"""
+"""Turn issues/<date>.xml into a Kindle-friendly e-book.   python3 make_issue.py 2026-12-30
+
+For another reader, with only some parts and without the notes meant for the owner:
+python3 make_issue.py 2026-12-30 --reader ai,f1 --out /some/folder"""
 import sys, zipfile, subprocess, tempfile, html, uuid
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -8,6 +11,24 @@ key = sys.argv[1]  # a date, or a date with a word for an extra issue: 2026-12-3
 date, extra = key[:10], key[10:].replace("-", " ")
 issue = ET.parse(here / "issues" / f"{key}.xml").getroot()
 secs = issue.findall("section")
+folder = here
+
+def for_reader(secs, wanted):
+    """Keep the front page, the chosen parts and the last page. Drop what is only for the owner."""
+    wanted = {"front", "made", *wanted} | ({"solution"} if "puzzle" in wanted else set())
+    secs = [s for s in secs if s.get("id") in wanted]
+    for s in secs:
+        skip = False
+        for e in list(s):
+            text = "".join(e.itertext())
+            if s.get("id") == "made" and e.tag == "h2": skip = "question" in text.lower()
+            gap = text.startswith("The gap:") and "puzzle" not in wanted
+            if skip or gap or "Morning paper folder" in text or "mine" in (e.get("class") or "").split(): s.remove(e)
+    return secs
+
+if "--reader" in sys.argv:
+    secs = for_reader(secs, set(sys.argv[sys.argv.index("--reader") + 1].split(",")))
+    folder = Path(sys.argv[sys.argv.index("--out") + 1])
 shown, number = issue.get("shown"), issue.get("number")
 NAME = "Morning Paper"
 
@@ -100,7 +121,7 @@ files["content.opf"] = f"""<?xml version="1.0" encoding="utf-8"?>
 <item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/>{''.join(f'<item id="s-{i}" href="{i}.xhtml" media-type="application/xhtml+xml"/>' for i in ids)}</manifest>
 <spine toc="ncx"><itemref idref="cover"/><itemref idref="nav"/>{''.join(f'<itemref idref="s-{i}"/>' for i in ids)}</spine></package>"""
 
-out = here / f"{NAME} {key}.epub"
+out = folder / f"{NAME} {key}.epub"
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr("mimetype", "application/epub+zip", zipfile.ZIP_STORED)
     z.writestr("META-INF/container.xml", '<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>')

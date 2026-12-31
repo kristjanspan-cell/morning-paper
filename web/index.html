@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Morning Paper</title>
+<link rel="stylesheet" href="page.css">
+<script type="module" src="page.js"></script>
+</head>
+<body>
+<div class="layout">
+
+<header class="opening">
+  <h1>A calm morning paper, sent to your Kindle</h1>
+  <p>News without the drama, in about ten minutes. Add the parts you like and pick your mornings.</p>
+</header>
+
+<aside class="device" aria-label="Preview of your paper">
+  <div class="screen" id="preview">
+    <p class="name">Morning Paper</p>
+    <p class="dateline"><span id="p-days">Every day</span><span>Your issue</span></p>
+    <ul id="p-topics"></ul>
+  </div>
+</aside>
+
+<main>
+  <form id="code-form" novalidate>
+    <label for="code">Your invite code</label>
+    <div class="row">
+      <input id="code" name="code" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="ana-xxxxxxxxxx" aria-describedby="code-help code-error" required>
+      <button type="submit">Open</button>
+    </div>
+    <p class="help" id="code-help">It came with the link to this page. You can use it again later to change your choices.</p>
+    <p class="error" id="code-error" role="alert"></p>
+  </form>
+
+  <form id="setup" novalidate hidden>
+    <section aria-labelledby="h-kindle">
+      <h2 id="h-kindle" tabindex="-1">Connect your Kindle</h2>
+      <ol class="steps">
+        <li>Open your Kindle settings on <a href="https://www.amazon.com/myk" target="_blank" rel="noopener noreferrer">amazon.com</a> or <a href="https://www.amazon.de/myk" target="_blank" rel="noopener noreferrer">amazon.de</a>. Use the account your Kindle is signed in to.</li>
+        <li>Choose <b>Preferences</b>, then <b>Personal Document Settings</b>.</li>
+        <li>Find your Kindle in the list and copy its email address. It ends in <b>@kindle.com</b>.</li>
+        <li>On the same page, find <b>Approved Personal Document E-mail List</b> and add this address, so Amazon lets the paper through:
+          <span class="copy"><code id="sender"></code><button type="button" class="quiet" id="copy">Copy address</button></span></li>
+      </ol>
+      <label for="kindle">Your Kindle’s email address</label>
+      <input id="kindle" name="kindle" type="email" inputmode="email" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="name_123@kindle.com" aria-describedby="kindle-error">
+      <p class="error" id="kindle-error" role="alert"></p>
+      <label class="check"><input type="checkbox" id="approved" aria-describedby="approved-error"> <span>I added the address above to my approved list</span></label>
+      <p class="error" id="approved-error" role="alert"></p>
+    </section>
+
+    <fieldset>
+      <legend>Add the parts you like</legend>
+      <p class="help">The front page is always in: three news stories, mostly about AI.</p>
+      <div class="topics" id="topics"></div>
+      <label for="other">Missing something?</label>
+      <input id="other" name="other" maxlength="60" autocomplete="off" placeholder="For example gardening or chess" aria-describedby="other-help">
+      <p class="help" id="other-help">This is a suggestion. The person who invited you decides what comes into the paper.</p>
+    </fieldset>
+
+    <fieldset aria-describedby="days-error">
+      <legend>Choose your mornings</legend>
+      <div class="chips presets">
+        <button type="button" class="quiet" data-days="mon tue wed thu fri sat sun">Every day</button>
+        <button type="button" class="quiet" data-days="mon tue wed thu fri">Weekdays</button>
+        <button type="button" class="quiet" data-days="sat sun">Weekends</button>
+      </div>
+      <div class="chips week" id="days"></div>
+      <p class="error" id="days-error" role="alert"></p>
+    </fieldset>
+
+    <div class="finish">
+      <button type="submit" id="send">Start my paper</button>
+      <p class="error" id="send-error" role="alert"></p>
+      <p class="help">AI writes the paper, so it can make mistakes. Every story links to its source. We keep only your Kindle address and these choices, and the person who invited you can see them.</p>
+      <button type="button" class="link" id="leave" hidden>Stop my paper and delete my details</button>
+    </div>
+  </form>
+
+  <section id="done" hidden aria-labelledby="h-done">
+    <h2 id="h-done" tabindex="-1"></h2>
+    <p id="done-text"></p>
+    <button type="button" class="quiet" id="again">Change my choices</button>
+  </section>
+</main>
+</div>
+</body>
+</html>

@@ -7,3 +7,9 @@ reader.md
 __pycache__/
 .DS_Store
 practice-progress.json
+# readers and keys: never upload
+web-keys.json
+readers-sent.log
+node_modules/
+.vercel/
+.env*
