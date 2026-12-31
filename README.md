@@ -21,6 +21,7 @@ A scheduled task in the Claude app runs all four steps each morning.
 | `template.xml` | A model issue |
 | `issues/` | The text of every issue |
 | `puzzles/` | The Python solutions, ready to run |
+| `practice.py`, `practice/` | Two-minute Python lessons: type the one missing piece. On a Mac, double-click `Practice.command` |
 
 ## Make your own
 You need a Mac with Python 3 and the Mail app. There is nothing else to install.

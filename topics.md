@@ -5,7 +5,7 @@ Names and years are starting points: check them at a source before printing. New
 
 ## Puzzles (from easy to harder)
 1. [x] 2026-12-30 Counting without counting twice: the free coffee (written in `template.xml`) | Python: variables, `for`, `range`, `%`, `if` and `or`
-2. [ ] Adding 1 to 100 in one line: pairs instead of a loop | Python: `sum()` and writing your own function with `def`
+2. [x] 2026-12-31 Adding 1 to 100 in one line: pairs instead of a loop | Python: `sum()` and writing your own function with `def`
 3. [ ] Even and odd: a light switch pressed many times | Python: `True`, `False` and lists
 4. [ ] Digits: which numbers equal a rule about their own digits | Python: turning numbers into text with `str()` and back with `int()`
 5. [ ] Remainders: which weekday is it in 1,000 days | Python: picking an item from a list by its position
@@ -27,7 +27,7 @@ Names and years are starting points: check them at a source before printing. New
 
 ## Microeconomics models
 1. [x] 2026-12-30 Marginal thinking: where should the next hour go (written in `template.xml`)
-2. [ ] Opportunity cost and comparative advantage
+2. [x] 2026-12-31 Opportunity cost and comparative advantage
 3. [ ] Elasticity: who really pays a price rise
 4. [ ] Price discrimination: why the same seat has five prices
 5. [ ] Two-part tariffs: entry fees and subscriptions
@@ -101,4 +101,4 @@ Use these between the news. Each must work with a normal AI chat, and never ask 
 7. [ ] Ask for a small spreadsheet formula and test it with three cases
 8. [ ] Learn a topic by being questioned instead of being told
 9. [ ] Compare two options with your own criteria and weights
-10. [ ] Write instructions the AI can reuse every time
+10. [x] 2026-12-31 Write instructions the AI can reuse every time

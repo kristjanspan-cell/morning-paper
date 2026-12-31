@@ -12,7 +12,8 @@ Read `reader.md` first: who the paper is for, what they know and what they want.
 3. Choose the stories, then read each article itself, not only its headline.
 4. Write `issues/<date>.xml` with the sections below and the classes from `template.xml`.
 5. Save the puzzle's code as `puzzles/<number>-<name>.py`, like the first one, run it, and compare its result with the
-   printed answer. The code in the issue and in the file must be the same.
+   printed answer. The code in the issue and in the file must be the same. Then write its practice
+   lesson and run `python3 practice.py --check <number>`.
 6. `python3 make_issue.py <date>` builds `Morning Paper <date>.epub`. Check the cover: no text may run past the lines.
 7. Compare every number and name with its source, and test every link.
 8. Tick the used puzzle, economics and practical AI topics in `topics.md` with the date.
@@ -27,7 +28,7 @@ In every issue:
 | Front page | `front` | Three stories, at least two about AI: what happened, what it means, what it means for the reader |
 | AI you can use | `ai` | One practical example to try the same day: the task, a prompt to copy, what to check, why it works |
 | Puzzle | `puzzle` | One small algorithm problem. The hint is a second `<h2>`, so it lands on its own page |
-| Solution | `solution` | Near the end: the answer, the idea, and a small Python lesson |
+| Solution | `solution` | Near the end: the answer, the idea, and a small Python lesson with one gap to fill |
 | How this issue was made | `made` | Sources, links to the originals, and one question to the reader |
 
 Changing by day. Leave one out when there is nothing worth reading:
@@ -61,13 +62,22 @@ There is no reel section. The owner does not need it now.
 - Teach one idea at a time and build on earlier ones. Follow the order in `topics.md`; step back if the reader says it is too hard.
 - The hint helps to start and does not give the answer away. Never put the answer on the puzzle or hint page.
   Not in the solution's headline either, because the contents page shows all headlines.
-- **The solution is a Python lesson.** In this order:
-  1. The answer to the last issue's "Change it yourself", with the changed lines of code.
-  2. The answer and the idea in plain words, without code.
-  3. "In Python": the whole program, 5 to 15 lines, with clear names instead of single letters.
-  4. "Line by line": what each new line does. Explain a thing fully the first time, later only in a few words.
-  5. "New today": the one or two Python ideas listed for this puzzle in `topics.md`, with a tiny example and its result.
-  6. "Change it yourself": one small change to try. Its answer comes in the next issue, checked with code.
+- **The solution is a short Python lesson to read.** In this order:
+  1. The answer and the idea in plain words, without code.
+  2. "In Python": the whole program, 5 to 12 lines, with clear names instead of single letters.
+  3. "Line by line": what each new line does. Explain a thing fully the first time, later only in a few words.
+  4. "New today": the one or two Python ideas listed for this puzzle in `topics.md`, with a tiny example and its result.
+  5. "Fill the gap": one line of code with `____` in it, to solve in the head, on the Kindle. The answer is the last line of
+     "How this issue was made".
+  6. "Two minutes on the Mac": one sentence. Double-click `Practice` in the Morning paper folder; lesson <number> is ready.
+- **No homework.** Never ask the reader to open a file, write a program from nothing or come back with an answer. The wish is
+  there, but starting is hard after many years without programming, so every step must be tiny and ready to go.
+  Do not mention lessons not done, and do not count days or streaks.
+- **Every puzzle gets a practice lesson**, `practice/<number>.json`, like the first two:
+  - 3 or 4 steps, about 2 minutes. The program is there and exactly one piece is missing, written as `____`.
+  - Step 1 is so easy that it cannot fail. Repeat something from an earlier lesson in it. The last step is the day's puzzle.
+  - The missing piece is short: a sign, a number, a name or one call. A hint helps, and "why" explains in one or two sentences.
+  - Test it with `python3 practice.py --check <number>`. All steps must say ok.
 - Use only Python that earlier issues have explained, plus today's new ideas. No clever one-liners before the plain version.
 - Code lines are at most 40 characters. Run the code before printing the answer.
 

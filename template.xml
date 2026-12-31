@@ -1,8 +1,7 @@
 <!-- The model for an issue. Copy the structure, not the date. The puzzle and the economics piece below were printed on
      30 December 2026 in issues/2026-12-30-new.xml: they are examples of length and tone, do not print them again.
-     The towel question is still open: the answer is 55 visits. Print it in the next issue, with the new line
-     `towel = visit % 7 == 0` and `if coffee or shake or towel:`. That issue also explains the first program line by line in
-     short, because the printed solution of 30 December had no "Line by line" part.
+     The issue of 31 December 2026 still asked for homework: push-ups from day 31 to day 60. Its answer is 1,365. Print it in one
+     friendly sentence in the next issue and add that it is step 4 of practice lesson 2. After that there is no homework.
      Notes like this one never reach the Kindle. -->
 <issue date="2026-12-31" shown="Thursday, 31 December 2026" number="Issue 2">
 
@@ -90,7 +89,12 @@ print(count)</pre>
 </ul>
 <h3>New today</h3>
 <p><b>%</b> gives the remainder of a division: 7 % 3 is 1, and 9 % 3 is 0. <b>=</b> stores a value, while <b>==</b> compares two values. Spaces at the start of a line matter: they show what belongs inside the loop.</p>
-<p class="do"><b>Change it yourself.</b> The gym adds a free towel on every 7th visit. You need one new line and one small change. The answer is in the next issue.</p>
+<h3>Fill the gap</h3>
+<p>No Mac needed. What belongs in the gap, so that this prints 1, 2, 3, 4 and 5?</p>
+<pre>for day in range(1, ____):
+    print(day)</pre>
+<p>The answer is on the last page.</p>
+<p class="do"><b>Two minutes on the Mac.</b> Double-click <i>Practice</i> in the Morning paper folder. Lesson 1 is ready.</p>
 </section>
 
 <section id="made" title="How this issue was made">
@@ -99,5 +103,6 @@ print(count)</pre>
 <p>Was the puzzle too easy, too hard or about right?</p>
 <h2>Read the originals</h2>
 <ul class="links"><li><a href="https://example.com">Title (Source)</a></li></ul>
+<p><b>The gap:</b> 6, because range leaves out its last number.</p>
 </section>
 </issue>

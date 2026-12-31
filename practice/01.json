@@ -1,0 +1,14 @@
+{
+ "title": "Lesson 1: the free coffee",
+ "steps": [
+  {"task": "Make Python work out 60 times 2.", "code": "print(60 ____ 2)", "want": "120", "answer": "*",
+   "hint": "On the keyboard, times is a star.", "why": "print() shows a result. * means times."},
+  {"task": "Count from 1 to 5.", "code": "for day in range(1, ____):\n    print(day)", "want": "1\n2\n3\n4\n5", "answer": "6",
+   "hint": "range stops just before its last number.", "why": "range(1, 6) gives 1, 2, 3, 4, 5. The last number is left out."},
+  {"task": "The gym gives a towel on every 7th visit. How many towels in 100 visits?", "code": "count = 0\nfor visit in range(1, 101):\n    if visit % ____ == 0:\n        count = count + 1\nprint(count)", "want": "14", "answer": "7",
+   "hint": "% gives what is left over after dividing. On every 7th visit, nothing is left over.", "why": "visit % 7 == 0 is true on visits 7, 14, 21 and so on."},
+  {"task": "Coffee on every 3rd visit, shake on every 5th, towel on every 7th.\nOn how many visits do you get something?", "code": "count = 0\nfor visit in range(1, 101):\n    coffee = visit % 3 == 0\n    shake = visit % 5 == 0\n    towel = visit % 7 == 0\n    if coffee or shake or ____:\n        count = count + 1\nprint(count)", "want": "55", "answer": "towel",
+   "hint": "Two of the three rewards are already in that line. Which one is missing?", "why": "or is true when at least one of them is true."}
+ ],
+ "end": "You just finished the towel exercise from the paper."
+}

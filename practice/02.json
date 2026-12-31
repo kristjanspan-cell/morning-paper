@@ -1,0 +1,14 @@
+{
+ "title": "Lesson 2: the push-up plan",
+ "steps": [
+  {"task": "Add the numbers from 1 to 10.", "code": "print(sum(range(1, ____)))", "want": "55", "answer": "11",
+   "hint": "range leaves out its last number.", "why": "sum() adds up everything that range() gives it."},
+  {"task": "Here is a small recipe called double. It does nothing until you call it.\nCall it with the number 21.", "code": "def double(number):\n    print(number * 2)\n\n____", "want": "42", "answer": "double(21)",
+   "hint": "Write its name, and put 21 in round brackets right after it.", "why": "def writes the recipe. double(21) uses it, with 21 in the box called number."},
+  {"task": "1 push-up on day 1, 2 on day 2, and so on. How many in 60 days?", "code": "def total(days):\n    print(sum(range(1, ____)))\n\ntotal(60)", "want": "1830", "answer": "days + 1",
+   "hint": "It should work for any number of days, so use the box called days. Remember what range leaves out.", "why": "days is 60 this time. Tomorrow it could be 90, and the recipe stays the same."},
+  {"task": "Now count only day 31 to day 60. The recipe has two boxes: first and last.", "code": "def total(first, last):\n    print(sum(range(____, last + 1)))\n\ntotal(31, 60)", "want": "1365", "answer": "first",
+   "hint": "Where should the counting begin?", "why": "A recipe can have as many boxes as you need. They are filled in order: 31 goes into first, 60 into last."}
+ ],
+ "end": "You just finished the push-up exercise from the paper."
+}
